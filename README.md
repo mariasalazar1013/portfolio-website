@@ -59,7 +59,7 @@ Runs on: http://localhost:5173
 ## Author
 
 Maria Salazar
-- GitHub: [@mariasalazar1225](https://github.com/mariasalazar1225)
+- GitHub: [@mariasalazar1013](https://github.com/mariasalazar1013)
 
 ## 📝 License
 
