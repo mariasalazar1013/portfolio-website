@@ -16,7 +16,7 @@ public class DataInitializer {
                 "Portfolio Website",
                 "A full-stack portfolio website built with Spring Boot and TypeScript",
                 "Java, Spring Boot, TypeScript, H2 Database",
-                "https://github.com/mariasalazar1225/portfolio-website",
+                "https://github.com/mariasalazar1013/portfolio-website",
                 "https://via.placeholder.com/400x300"
             ));
 
