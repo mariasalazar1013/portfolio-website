@@ -5,11 +5,11 @@ Full-stack portfolio website showcasing my software projects.
 ## Tech Stack
 
 ### Backend
-- Java 21
-- Spring Boot 3.5.6
-- Maven
-- H2 Database (development)
-- JPA/Hibernate
+- **Java 21** (running on Java 25)
+- **Spring Boot 3.5.6**
+- **Gradle 8.14** - Build tool
+- **H2 Database** (development)
+- **JPA/Hibernate** - ORM
 
 ### Frontend
 - TypeScript
@@ -31,12 +31,35 @@ portfolio-website/
 - Node.js 18+
 - npm
 
-### Backend
+### Backend (Gradle)
 ```bash
 cd backend
-./mvnw spring-boot:run
 ```
 Runs on: http://localhost:8080
+
+**Gradle Commands:**
+```bash
+# Build project
+.\gradlew.bat clean build
+
+# Run tests only
+.\gradlew.bat test
+
+# Run without tests
+.\gradlew.bat build -x test
+
+# Clean build artifacts
+.\gradlew.bat clean
+
+# List all tasks
+.\gradlew.bat tasks
+```
+
+##  Build Performance
+
+**Clean build:** ~19 seconds  
+**Incremental build:** ~2 seconds  
+**Gradle's incremental compilation saves significant development time!**
 
 ### Frontend
 ```bash
