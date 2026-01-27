@@ -17,10 +17,11 @@ Full-stack portfolio website showcasing my software projects.
 - Vanilla JavaScript
 - CSS3
 
+
 ## Project Structure
 ```
 portfolio-website/
-├── backend/          # Spring Boot REST API
+├── backend/          # Spring Boot REST API (Gradle)
 └── frontend/         # TypeScript UI
 ```
 
